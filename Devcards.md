@@ -1,1 +1,0 @@
-![](https://drive.google.com/folderview?id=0By3ubXPH2vRifkJVTEhlQlFPREsyMGFZWnptbWN0QmhPcFFEVG1RazVLcGFBeXJ2dzZ0akk&usp=sharing_eid)
