@@ -1,4 +1,4 @@
-
+`bonk`
 [Raw Pizza Box Goodness](https://drive.google.com/file/d/0B0UqP5KVDMaNaFBBSmdwLWFWMFE/view?usp=sharing)
 
 #Notes:
@@ -6,17 +6,17 @@
 ---------------------------------
 ##Development Card Controller
 
-`Attributes`
+Attributes
 
-`Input`
-    `time`
+Input
+    time
 
-`Return`
-    `String screenOutPut`
-    `String item`
-	`Integer numberOfZombies`
-    `Integer healthDifferential	`
-    `Integer time`
+Return
+    String screenOutPut
+    String item
+	Integer numberOfZombies
+    Integer healthDifferential	
+    Integer time
 
 ---------------------------------
 ##Player
