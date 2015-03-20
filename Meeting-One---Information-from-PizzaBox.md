@@ -5,19 +5,19 @@
 
 ---------------------------------
 ##Development Card Controller
-`
-Attributes
 
-Input
-    time
+`Attributes`
 
-Return
-    String screenOutPut
-    String item
-	Integer numberOfZombies
-    Integer healthDifferential	
-    Integer time
-`
+`Input`
+    `time`
+
+`Return`
+    `String screenOutPut`
+    `String item`
+	`Integer numberOfZombies`
+    `Integer healthDifferential	`
+    `Integer time`
+
 ---------------------------------
 ##Player
 Attributes
