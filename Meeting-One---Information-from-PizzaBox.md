@@ -6,25 +6,24 @@
 ---------------------------------
 ##Development Card Controller
 
-Attributes
+###Attributes
 
-Input
-    time
-`
-Return
-    String screenOutPut
-    String item
-	Integer numberOfZombies
-    Integer healthDifferential	
-    Integer time
-`
+###Input
+Interger time
+
+###Return
+String screenOutPut
+String item
+Integer numberOfZombies
+Integer healthDifferential	
+Integer time
 
 ---------------------------------
 ##Player
-Attributes
-    Integer strength
-    Integer health
-    String Room
+###Attributes
+Integer strength
+Integer health
+String Room
 
 
 ---------------------------------
@@ -42,7 +41,8 @@ Attributes
 Dictionary of Rooms
 https://github.com/KBarros2014/AdvancedProgramming/blob/master/Resources/Rooms.py
 
-###Room object
+##Room object
+###Attributes
 String name
 Integer zombies
 Boolean north
