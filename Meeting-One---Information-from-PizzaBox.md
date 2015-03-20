@@ -1,9 +1,10 @@
-![](https://drive.google.com/file/d/0B0UqP5KVDMaNaFBBSmdwLWFWMFE/view?usp=sharing)
 
-Notes:
+[Raw Pizza Box Goodness](https://drive.google.com/file/d/0B0UqP5KVDMaNaFBBSmdwLWFWMFE/view?usp=sharing)
+
+#Notes:
 
 ---------------------------------
-Development Card Controller
+##Development Card Controller
 Attributes
 
 Input
@@ -17,7 +18,7 @@ Return
     Integer time
 
 ---------------------------------
-Player
+##Player
 Attributes
     Integer strength
     Integer health
@@ -25,21 +26,21 @@ Attributes
 
 
 ---------------------------------
-CombatController
+##CombatController
 
 
 
 ---------------------------------
-Game Controller
+##Game Controller
 
 
 
 ---------------------------------
-Room controller.
+##Room controller.
 Dictionary of Rooms
 https://github.com/KBarros2014/AdvancedProgramming/blob/master/Resources/Rooms.py
 
-Room object
+###Room object
 String name
 Integer zombies
 Boolean north
@@ -49,7 +50,9 @@ Boolean west
 
 ---------------------------------
 
-Load/Save
+##Load/Save
 
 ---------------------------------
-Room Layout
+## Room Layout
+[Raw Pizza Box Goodness](https://drive.google.com/file/d/0B0UqP5KVDMaNaFBBSmdwLWFWMFE/view?usp=sharing)
+
