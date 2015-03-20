@@ -15,7 +15,7 @@ Interger time<br>
 String screenOutPut<br>
 String item<br>
 Integer numberOfZombies<br>
-Integer healthDifferential<br>	
+Integer healthDifferential<br>
 Integer time<br>
 
 ---------------------------------
