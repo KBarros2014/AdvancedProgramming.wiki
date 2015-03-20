@@ -9,22 +9,21 @@
 ###Attributes
 
 ###Input
-Interger time
+Interger time<br>
 
 ###Return
 String screenOutPut<br>
-String item
-
-Integer numberOfZombies
-Integer healthDifferential	
-Integer time
+String item<br>
+Integer numberOfZombies<br>
+Integer healthDifferential<br>	
+Integer time<br>
 
 ---------------------------------
 ##Player
 ###Attributes
-Integer strength
-Integer health
-String Room
+Integer strength<br>
+Integer health<br>
+String Room<br>
 
 
 ---------------------------------
@@ -39,17 +38,17 @@ String Room
 
 ---------------------------------
 ##Room controller.
-Dictionary of Rooms
+Dictionary of Rooms<br>
 https://github.com/KBarros2014/AdvancedProgramming/blob/master/Resources/Rooms.py
 
 ##Room object
 ###Attributes
-String name
-Integer zombies
-Boolean north
-Boolean east
-Boolean south
-Boolean west
+String name<br>
+Integer zombies<br>
+Boolean north<br>
+Boolean east<br>
+Boolean south<br>
+Boolean west<br>
 
 ---------------------------------
 
